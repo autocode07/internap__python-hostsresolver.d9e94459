@@ -24,11 +24,10 @@ _hosts_cache = {}
 
 
 def gethostbyname(host):
-    try:
+    """TODO: Implement this function"""
+    if host in _hosts_cache:
         return _hosts_cache[host]
-    except KeyError:
-        _hosts_cache[host] = _gethostbyname(host)
-    return _hosts_cache[host]
+    return _gethostbyname(host)
 
 
 def getaddrinfo(host, port, *args, **kwargs):
