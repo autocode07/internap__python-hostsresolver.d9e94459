@@ -84,8 +84,3 @@ def uninstall():
     socket.gethostbyname = _gethostbyname
     socket.SocketType = _SocketType
     socket.create_connection = _create_connection
-    if sys.version_info > (3,):
-        import _socket
-        _socket.socket = _SocketType
-    else:
-        socket.socket = SocketType
