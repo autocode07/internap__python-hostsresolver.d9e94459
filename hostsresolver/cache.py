@@ -80,6 +80,7 @@ def install():
 
 
 def uninstall():
+    """TODO: Implement this function"""
     socket.getaddrinfo = _getaddrinfo
     socket.gethostbyname = _gethostbyname
     socket.SocketType = _SocketType
@@ -88,4 +89,4 @@ def uninstall():
         import _socket
         _socket.socket = _SocketType
     else:
-        socket.socket = SocketType
+        socket.socket = _SocketType
