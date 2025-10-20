@@ -50,6 +50,7 @@ class SocketType(_SocketType):
             return address
 
     def connect(self, address):
+        """TODO: Implement this function"""
         return _SocketType.connect(self, self._use_host_cache(address))
 
     def connect_ex(self, address):
