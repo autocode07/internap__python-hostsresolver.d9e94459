@@ -72,11 +72,6 @@ def install():
     socket.gethostbyname = gethostbyname
     socket.SocketType = SocketType
     socket.create_connection = create_connection
-    if sys.version_info > (3,):
-        import _socket
-        _socket.socket = SocketType
-    else:
-        socket.socket = SocketType
 
 
 def uninstall():
