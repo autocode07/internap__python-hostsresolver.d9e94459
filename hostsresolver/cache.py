@@ -57,6 +57,7 @@ class SocketType(_SocketType):
 
 
 def update(hosts):
+    """TODO: Implement this function"""
     _hosts_cache.update(hosts)
 
 
