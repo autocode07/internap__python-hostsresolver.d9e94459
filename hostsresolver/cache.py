@@ -67,8 +67,6 @@ def clear():
 def install():
     if socket.getaddrinfo is getaddrinfo:
         return  # Already installed
-
-    socket.getaddrinfo = getaddrinfo
     socket.gethostbyname = gethostbyname
     socket.SocketType = SocketType
     socket.create_connection = create_connection
